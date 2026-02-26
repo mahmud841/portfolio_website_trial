@@ -1,0 +1,38 @@
+# Node.js modules
+node_modules/
+
+# Build output
+.next/
+out/
+
+# Local environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+logs
+*.log
+
+# OS specific files
+.DS_Store      # macOS
+Thumbs.db      # Windows
+
+# IDE/editor specific files
+.vscode/
+.idea/
+
+# npm and yarn lock files (optional, if you want to avoid committing them)
+# package-lock.json
+# yarn.lock
+
+# Coverage output
+coverage/
+
+# .env files or credentials if you don't want them in version control
+*.env
+
+# Large files that you don't want to commit (e.g., media, generated files)
+# You can manually add files here if they exceed the GitHub file size limit
